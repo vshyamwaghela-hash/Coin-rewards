@@ -1,0 +1,6 @@
+{
+  "name": "Coin Rewards",
+  "description": "Play games, solve quizzes, complete download offers and social tasks, watch ads, and withdraw cash to PhonePe, Google Pay, UPI, Paytm, or redeem codes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
